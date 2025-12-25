@@ -1,0 +1,8 @@
+{
+  "name": "Nabla Academy - Cinema & Digital Arts Training",
+  "description": "A professional educational website for Nabla Academy in Douala, featuring program catalogs, online admissions, student galleries, and an AI-powered academic advisor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
